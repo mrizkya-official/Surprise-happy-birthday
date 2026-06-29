@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love 💖</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="romantic-music">
+        <source src="instrumen-musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="slide1" class="slide slide-1 active-slide">
+        <div class="scary-box">
+            <div class="scary-title">PERINGATAN</div>
+            <p style="font-size: 1.1rem; color: #d6b499; margin-bottom: 30px; letter-spacing: 1px;">Jangan klik tombol di bawah ini jika tidak siap menerima keindahan...</p>
+            <button class="scary-btn" onclick="startSurprise()">Buka Kejutan</button>
+        </div>
+    </div>
+
+    <div id="slide2" class="slide slide-2">
+        <div class="elegant-title">Barakallah Fii Umrik</div>
+        <div class="main-msg">Cinta Terbaikku</div>
+        <div id="particles-container"></div>
+    </div>
+
+    <div id="slide3" class="slide slide-3">
+        <div class="romantic-video-bg"></div>
+        <div class="video-box-glow">
+            <div class="video-container">
+                <video id="kado-video" autoplay muted playsinline>
+                    <source src="UlangTahun.mp4" type="video/mp4">
+                    Maaf, browser Anda tidak mendukung pemutaran video.
+                </video>
+            </div>
+        </div>
+        <div class="particles-container-video"></div>
+    </div>
+
+    <div id="slide4" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fotosatu.jpeg" alt="Kenangan 1"></div>
+        <div class="slide-text">"Hari ini adalah tentangmu. Tentang keindahan jiwamu, senyumanmu yang menghangatkan, dan perjalanan luar biasa yang kamu lalui."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide5" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fotodua.png" alt="Kenangan 2"></div>
+        <div class="slide-text">"Barakallah fii umrik. Semoga Allah SWT senantiasa melimpahkan rahmat, keberkahan, dan kasih sayang-Nya dalam setiap langkahmu. Di usia yang baru ini, semoga imanmu semakin kokoh dan hatimu semakin tenang."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide6" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fototiga.png" alt="Kenangan 3"></div>
+        <div class="slide-text">"Semoga tubuhmu kuat dan jiwamu sehat untuk terus meraih mimpi-mimpimu. Panjang umur, penuh kebijaksanaan, dan kenangan indah."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide7" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fotoempat.png" alt="Kenangan 4"></div>
+        <div class="slide-text">"Always Happy. May happiness find you in every corner of your day."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide8" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fotosatu.jpeg" alt="Kenangan 5"></div>
+        <div class="slide-text" style="font-size: 2.5rem; color: #c5a059;">"Dan apa yang kamu harapkan tercapai 💕"</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide9" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fotodua.png" alt="Kenangan 6"></div>
+        <div class="slide-text">"Aku berdoa agar setiap doa yang kamu langitkan segera dijabah. Setiap cita-cita yang kamu simpan dalam diam, biarlah semesta bekerja untuk mewujudkannya untukmu."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide10" class="slide slide-showcase">
+        <div class="photo-frame"><img src="fototiga.png" alt="Kenangan 7"></div>
+        <div class="slide-text">"Tetap jadi orang dengan versi terbaik yang aku kenal ya."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide11" class="slide slide-showcase">
+        <div class="photo-frame" style="border-color: #d8c3a5;"><img src="fotoempat.png" alt="Kenangan Spesial"></div>
+        <div class="slide-text" style="font-style: normal; font-weight: 600;">"Kehadiranmu adalah kado terindah bagi dunia, dan cintamu adalah rumah ternyaman bagi hatiku."</div>
+        <div class="particles-container-slide"></div>
+    </div>
+
+    <div id="slide12" class="slide slide-envelope">
+        <div class="envelope-card">
+            <div class="envelope-icon"><i class="fa-regular fa-envelope"></i></div>
+            <div class="envelope-title">To my beloved:</div>
+            <div class="envelope-names">Zahra / Fany Gemoy / Lillah Kholillah</div>
+            <div class="envelope-from">From: The one who loves you</div>
+            <div class="envelope-author">(Mr. Muhammad Rizky Apryansyah)</div>
+        </div>
+        <div class="big-glowing-heart">❤️</div>
+        <div class="particles-container-envelope"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

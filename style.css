@@ -1,0 +1,323 @@
+/* CSS Base & Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body, html { 
+    width: 100%; 
+    height: 100%; 
+    font-family: 'Montserrat', sans-serif; 
+    overflow-x: hidden;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* Container Slide Utama */
+.slide {
+    width: 100vw;
+    height: 100vh;
+    display: none; /* Disembunyikan secara default */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    padding: 30px;
+    transition: opacity 1s ease-in-out;
+}
+
+.active-slide { 
+    display: flex; 
+}
+
+/* Slide 1: Tegang / Misterius tapi Elegan */
+.slide-1 { 
+    background: radial-gradient(circle, #201611 0%, #050403 100%); 
+}
+
+.scary-box {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 60px 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(214, 180, 153, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.scary-title { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 3.5rem; 
+    color: #d6b499; 
+    margin-bottom: 15px; 
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    animation: pulse 2s infinite alternate;
+}
+
+.scary-btn {
+    background: linear-gradient(135deg, #c5a059, #8c6d30);
+    color: #fff;
+    padding: 18px 45px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(197, 160, 89, 0.3);
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.scary-btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(197, 160, 89, 0.5);
+    background: linear-gradient(135deg, #d8b46c, #a6813a);
+}
+
+/* Slide 2: Kejutan Megah (Balon & Love) */
+.slide-2 {
+    background: linear-gradient(135deg, #fdfbf7 0%, #f4ebd8 100%);
+    color: #5b4a3e;
+}
+
+.elegant-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 6rem;
+    color: #c5a059;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 2px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.main-msg {
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-top: 20px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #7c6857;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Efek Partikel Berterbangan (Balon, Love, Kertas) */
+.particle {
+    position: absolute;
+    animation: flyUp 4.5s linear forwards;
+    pointer-events: none;
+    z-index: 5;
+    font-size: 2.5rem;
+}
+
+@keyframes flyUp {
+    0% { transform: translateY(100vh) scale(0); opacity: 1; }
+    15% { transform: translateY(75vh) scale(1.2); }
+    85% { opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1.8); opacity: 0; }
+}
+
+/* Slide 3: Video Potrait Estetik dengan Animasi Box dan Background Romantis */
+.slide-3 { 
+    background-color: #050403; 
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background Romantis dan Animasi di Slide Video */
+.romantic-video-bg {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at 30% 20%, rgba(248, 187, 208, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(197, 160, 89, 0.15) 0%, transparent 50%), #050403;
+    z-index: 1;
+}
+
+/* Animasi Glow/Cahaya Berkedip pada Box Video */
+.video-box-glow {
+    position: relative;
+    padding: 8px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #c5a059, #fff, #c5a059, #7c6857);
+    background-size: 400% 400%;
+    animation: gradientBorder 3s ease infinite;
+    box-shadow: 0 0 40px rgba(197, 160, 89, 0.5);
+    z-index: 3;
+}
+
+@keyframes gradientBorder {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.video-container {
+    width: auto;
+    height: 75vh; 
+    max-height: 620px;
+    aspect-ratio: 9 / 16; /* Rasio Potrait */
+    border-radius: 15px;
+    overflow: hidden;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* Kontainer partikel khusus untuk slide video */
+.particles-container-video {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Slide Showcase Foto & Kata Romantis */
+.slide-showcase {
+    background: linear-gradient(135deg, #f5efe6 0%, #e8dec9 100%);
+    color: #5b4a3e;
+    position: relative;
+}
+
+/* Kontainer partikel khusus untuk slide foto */
+.particles-container-slide {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.photo-frame {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 6px solid #fff;
+    box-shadow: 0 20px 40px rgba(91, 74, 62, 0.15);
+    overflow: hidden;
+    margin-bottom: 30px;
+    animation: zoomIn 0.8s ease-in-out;
+    z-index: 2;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    max-width: 850px;
+    font-style: italic;
+    line-height: 1.5;
+    font-weight: 600;
+    color: #5b4a3e;
+    padding: 0 20px;
+    animation: fadeInText 1s ease-in-out;
+    z-index: 2;
+}
+
+/* --- TAMBAHAN DESAIN: Slide 12 Amplop & Love Besar --- */
+.slide-envelope {
+    background: radial-gradient(circle, #1a1114 0%, #050304 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.particles-container-envelope {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.envelope-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 40px 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    max-width: 650px;
+    z-index: 3;
+    animation: envelopeFadeIn 1.5s ease-in-out;
+}
+
+.envelope-icon {
+    font-size: 4rem;
+    color: #d6b499;
+    margin-bottom: 20px;
+}
+
+.envelope-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: #d8c3a5;
+    margin-bottom: 10px;
+}
+
+.envelope-names {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #e6c687;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.envelope-from {
+    font-size: 1.2rem;
+    color: #aaa;
+    font-style: italic;
+}
+
+.envelope-author {
+    font-size: 1.3rem;
+    color: #c5a059;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* Efek LOVE BESAR di Tengah */
+.big-glowing-heart {
+    position: absolute;
+    font-size: 8rem;
+    z-index: 2;
+    opacity: 0.15; /* Dibuat samar agar tulisan tetap terbaca jelas */
+    animation: heartbeat 1.5s infinite alternate;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.15); }
+}
+
+@keyframes envelopeFadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Animasi Dasar Halaman */
+@keyframes pulse {
+    0% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeInText {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
